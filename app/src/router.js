@@ -5,6 +5,7 @@ export default createRouter({
   routes: [
     { path: '/', redirect: '/organizations' },
     { path: '/organizations', component: () => import('./pages/OrganizationsPage.vue'), meta: { title: 'Организации' } },
+    { path: '/departments', component: () => import('./pages/DepartmentsPage.vue'), meta: { title: 'Отделы' } },
     { path: '/positions', component: () => import('./pages/PositionsPage.vue'), meta: { title: 'Должности' } },
   ],
 });
